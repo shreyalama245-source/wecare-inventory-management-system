@@ -1,0 +1,32 @@
+--------------------------------------------------------------
+
+                           INVOICE                            
+
+--------------------------------------------------------------
+
+	 	 WeCare Wholesale
+Kamalpokhari, Kathmandu | Phone No: 9814567810, 9865740312
+
+Date:2025-5-14	Time:10:24:8
+
+Customer Name: Sush
+Phone Number: 1234567890
+
+
+Items Purchased:
+--------------------------------------------------------------
+
+S.N.   Product Name        Brand Name      Quantity    Price  
+--------------------------------------------------------------
+
+1      Vitamin C Serum  Garnier        12     2000  
+2      Sunscreen        Aqualogica     15     1400  
+3      Skin Cleanser    Cetaphil       23     560   
+--------------------------------------------------------------
+Free Items: 7 (Buy 3 Get 1 Free Offer)
+
+Total Amount: NPR 57880
+--------------------------------------------------------------
+
+Thank you for shopping with us!
+--------------------------------------------------------------
